@@ -1,12 +1,13 @@
 
 
 import './App.css'
+import Router from './routes/Router'
 
 function App() {
   return (
-    <div className="App">
-      <h1>Rick and Morty Workshop</h1>
-    </div>
+    <>
+      <Router />
+    </>
   )
 
 }
